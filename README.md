@@ -6,20 +6,20 @@ I have a great interest in exploring the world of computer science and participa
 
 This is where I upload my programming projects, whether academic-related or personal. Stay tuned!
 
-## Languages
-- C
-- Java
+## Languages/Frameworks
+- JavaScript
+- Express.js
 - HTML
 - CSS
-- JavaScript
+- SQL
 - Python
+- C
+- Java
 
 ## Currently working on
 - A bot to solve Sokoban levels
-- Grinding Kattis and Hackerrank
-- Further exploring Python
-- Learning Ruby, R, and Kotlin
-- Practicing Git using the command line
+- A chess club management system app
+- A learning model to interpret Filipino code-switched text
 
 <!--
 **janaquino8/janaquino8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
