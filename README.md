@@ -17,9 +17,9 @@ This is where I upload my programming projects, whether academic-related or pers
 - Java
 
 ## Currently working on
-- A bot to solve Sokoban levels
-- A chess club management system app
-- A learning model to interpret Filipino code-switched text
+- A bot to identify English and Filipino words in code-switched Filipino text
+- A backend API for a chess club tracker dashboard
+- and more!
 
 <!--
 **janaquino8/janaquino8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
