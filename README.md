@@ -1,25 +1,30 @@
-# Hello everyone! I'm Jan! 👋
+# What's good? I'm Jan! 👋
 
 I am an undergraduate student from De La Salle University, taking a Bachelor of Science in Computer Science Major in Software Technology degree.
 
-I have a great interest in exploring the world of computer science and participating in extracurricular organizations.
+I have a great interest in exploring the world of computer science and participating in extracurricular activities.
 
 This is where I upload my programming projects, whether academic-related or personal. Stay tuned!
 
 ## Languages/Frameworks
 - JavaScript
+- TypeScript
 - Express.js
+- Python
+- MySQL
 - HTML
 - CSS
-- SQL
-- Python
-- C
 - Java
+- C
 
 ## Currently working on
-- A bot to identify English and Filipino words in code-switched Filipino text
-- A backend API for a chess club tracker dashboard
-- and more!
+- An API for a chess club tracker dashboard
+- Delving into the greedy algorithm
+
+## Would like to learn (in the future)
+- Python Flask
+- Ruby
+- React/Vue/frontend basically haha
 
 <!--
 **janaquino8/janaquino8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
