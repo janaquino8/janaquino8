@@ -18,8 +18,9 @@ This is where I upload my programming projects, whether academic-related or pers
 - C
 
 ## Currently working on
-- An API for a chess club tracker dashboard
-- Delving into the greedy algorithm
+- Organizational relations for a flagship event
+- A lab reservation web app
+- Grinding integral calculus
 
 ## Would like to learn (in the future)
 - Python Flask
