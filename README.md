@@ -12,22 +12,6 @@ I have a great interest in exploring the world of computer science and participa
 
 This is where I upload my programming projects, whether academic-related or personal. Stay tuned!
 
-## Languages/Frameworks
-- JavaScript
-- TypeScript
-- Express.js
-- Python
-- MySQL
-- HTML
-- CSS
-- Java
-- C
-
-## Currently working on
-- Organizational relations for a flagship event
-- A lab reservation web app
-- Grinding integral calculus
-
 ## Would like to learn (in the future)
 - Python Flask
 - Ruby
