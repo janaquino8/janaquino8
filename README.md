@@ -1,3 +1,9 @@
+<div align="center">
+  <a href="https://gitpeak.vercel.app/?username=YOUR_USERNAME">
+    <img src="https://gitpeak.vercel.app/api/readme?username=janaquino8&theme=Gruvbox+Dark" alt="My GitHub Stats" />
+  </a>
+</div>
+
 # What's good? I'm Jan! 👋
 
 I am an undergraduate student from De La Salle University, taking a Bachelor of Science in Computer Science Major in Software Technology degree.
