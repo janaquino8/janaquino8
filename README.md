@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://gitpeak.vercel.app/?username=YOUR_USERNAME">
+  <a href="https://gitpeak.vercel.app/?username=janaquino8">
     <img src="https://gitpeak.vercel.app/api/readme?username=janaquino8&theme=Gruvbox+Dark" alt="My GitHub Stats" />
   </a>
 </div>
