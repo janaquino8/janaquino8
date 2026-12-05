@@ -12,10 +12,11 @@ I have a great interest in exploring the world of computer science and participa
 
 This is where I upload my programming projects, whether academic-related or personal. Stay tuned!
 
-## Would like to learn (in the future)
-- Python Flask
-- Ruby
-- React/Vue/frontend basically haha
+## Would like to enhance on (in the future)
+- UI design
+- Data science
+- Intelligent systems
+- Design patterns
 
 <!--
 **janaquino8/janaquino8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
